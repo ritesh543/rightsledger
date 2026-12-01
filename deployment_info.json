@@ -1,0 +1,24 @@
+{
+  "rights_ledger": {
+    "title": "RightsLedger — Evidence-Based Release Clearance on GenLayer",
+    "description": "A GenLayer Intelligent Contract that reviews reuse permissions across an asset’s source lineage and invalidates clearances when a source’s terms change or it is retired.",
+    "file": "contracts/rights_ledger.py",
+    "chain_id": 61999,
+    "address": "0x290d25798D61bdD3961502FAcAB35F42A1cEa0A4",
+    "receipt": "0xde7bf82cf7ac00d9ec0bafce544d0ffb9bcb55617f035503776676d96847724e",
+    "constructor_args": [],
+    "explorer": "https://explorer-studio.genlayer.com/address/0x290d25798D61bdD3961502FAcAB35F42A1cEa0A4",
+    "receipt_url": "https://explorer-studio.genlayer.com/tx/0xde7bf82cf7ac00d9ec0bafce544d0ffb9bcb55617f035503776676d96847724e",
+    "deployment_method": "GenLayer JS SDK against the hosted StudioNet RPC, full consensus",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "source_sha256": "e43302fcb80c4b4f2c082f7218054dd79be94ac4877ff306c657e5e165564414",
+    "source_bytes": 15234,
+    "method_count": 13,
+    "initial_counts": {
+      "assets": 0,
+      "clearances": 0
+    }
+  }
+}

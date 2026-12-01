@@ -1,0 +1,50 @@
+{
+  "address": "0x290d25798D61bdD3961502FAcAB35F42A1cEa0A4",
+  "status": "PASS",
+  "transactions": [
+    {
+      "method": "register_asset",
+      "hash": "0xeea28f09b7303f032ef44ae87c2b6f8bd23df2f3b7d9d3f5e8fe97832dc04be6",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "register_asset",
+      "hash": "0x6bfa3bd7a25b260db968a5a0dcc6a117ce604280d0008a2d15b7b0e71145a5d3",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "open_clearance",
+      "hash": "0xb3828d3ad9f7fadece9536df39518d116772cc89617e169778724e75b589da2f",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "review_source",
+      "hash": "0xd6f4112b96b8c0bd367353e7fd6a5e93d111bb8f13a1f0d956d54e4ba636ee57",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "review_source",
+      "hash": "0x910a1a994377cee5e77ded0cee8b1eef4f75020199fa12cb8690258c76de1605",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "finalize_clearance",
+      "hash": "0xbe61ac519c6bf37b29f0598d8319c9b1a5e41c99d9c02a1eadfb554fe12c2932",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "update_terms",
+      "hash": "0xaeb18411a96566cf98f41f876c336a6af741f4861267d231b2d936d8d28c847f",
+      "status": "FINALIZED"
+    }
+  ],
+  "observed": {
+    "clearance_id": 0,
+    "reviewed_sources": [
+      0,
+      1
+    ],
+    "after_clearance": "APPROVED",
+    "after_parent_revision": "STALE"
+  }
+}

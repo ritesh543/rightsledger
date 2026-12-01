@@ -1,0 +1,21 @@
+{
+  "terms": {
+    "label": "Worldwide open reuse",
+    "statements": [
+      "Worldwide commercial use, modification and redistribution for every purpose are allowed without conditions."
+    ]
+  },
+  "scope": {
+    "purpose": "Publish a searchable digital archive",
+    "territory": "Worldwide",
+    "commercial": true,
+    "modification": true,
+    "redistribution": true
+  },
+  "revised_terms": {
+    "label": "Revised scope",
+    "statements": [
+      "Commercial use of this material is prohibited."
+    ]
+  }
+}

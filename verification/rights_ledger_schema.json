@@ -1,0 +1,212 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "counts": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "finalize_clearance": {
+      "params": [
+        [
+          "clearance_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    },
+    "find_asset": {
+      "params": [
+        [
+          "owner",
+          "string"
+        ],
+        [
+          "reference",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "find_clearance": {
+      "params": [
+        [
+          "applicant",
+          "string"
+        ],
+        [
+          "reference",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_asset": {
+      "params": [
+        [
+          "asset_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_clearance": {
+      "params": [
+        [
+          "clearance_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_review": {
+      "params": [
+        [
+          "clearance_id",
+          "int"
+        ],
+        [
+          "source_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_terms": {
+      "params": [
+        [
+          "asset_id",
+          "int"
+        ],
+        [
+          "version",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "open_clearance": {
+      "params": [
+        [
+          "asset_id",
+          "int"
+        ],
+        [
+          "reference",
+          "string"
+        ],
+        [
+          "scope_json",
+          "string"
+        ],
+        [
+          "review_seconds",
+          "int"
+        ],
+        [
+          "valid_seconds",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "register_asset": {
+      "params": [
+        [
+          "reference",
+          "string"
+        ],
+        [
+          "content_sha256",
+          "string"
+        ],
+        [
+          "parents_json",
+          "string"
+        ],
+        [
+          "terms_json",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "retire_asset": {
+      "params": [
+        [
+          "asset_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "review_source": {
+      "params": [
+        [
+          "clearance_id",
+          "int"
+        ],
+        [
+          "source_id",
+          "int"
+        ],
+        [
+          "snapshot_hash",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    },
+    "update_terms": {
+      "params": [
+        [
+          "asset_id",
+          "int"
+        ],
+        [
+          "expected_version",
+          "int"
+        ],
+        [
+          "terms_json",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    }
+  }
+}
